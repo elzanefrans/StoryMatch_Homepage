@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Dashboard – StoryMatch</title>
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Lato&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="elegant-header">
+    <a href="index.html"><img src="StoryMatch_-_Primary_logo-removebg-preview.png" alt="StoryMatch Logo" class="logo-image" /></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="writer-dashboard.html" class="active">Dashboard</a>
+      <a href="author-profile.html">Profile</a>
+      <a href="story-submission.html">Submit Story</a>
+    </nav>
+  </header>
+
+  <!-- Hero / Welcome Banner -->
+  <section class="hero dashboard-hero">
+    <div class="welcome-content">
+      <h1>Welcome Back, Writer! 👋</h1>
+      <p>You’ve published 2 stories and earned R1,820 so far. Keep writing!</p>
+    </div>
+  </section>
+
+  <!-- Stats Cards -->
+  <section class="dashboard-stats">
+    <div class="stat-card">
+      <h3>Published Stories</h3>
+      <p id="published-count">2</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Total Reads</h3>
+      <p id="reads-count">1,240</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Earnings</h3>
+      <p id="earnings">R1,820</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>Reader Rating</h3>
+      <p>⭐ 4.8</p>
+    </div>
+  </section>
+
+  <!-- Recent Submissions Table -->
+  <section class="table-section">
+    <h2>My Stories</h2>
+    <table class="stories-table">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Genre</th>
+          <th>Status</th>
+          <th>Reads</th>
+          <th>Earnings</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>The Day She Found Her Voice</td>
+          <td>Hopeful Romance</td>
+          <td><span class="status published">Published</span></td>
+          <td>720</td>
+          <td>R1,050</td>
+          <td>15 Nov 2025</td>
+        </tr>
+        <tr>
+          <td>Letters to My Younger Self</td>
+          <td>Emotional Drama</td>
+          <td><span class="status published">Published</span></td>
+          <td>520</td>
+          <td>R770</td>
+          <td>3 Oct 2025</td>
+        </tr>
+        <tr>
+          <td>The Last Train Home</td>
+          <td>Melancholy Drama</td>
+          <td><span class="status submitted">Submitted</span></td>
+          <td>-</td>
+          <td>Pending</td>
+          <td>25 Nov 2025</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Quick Actions & Notifications -->
+  <section class="actions-notifications">
+    <!-- Quick Actions -->
+    <div class="quick-actions">
+      <h3>What Would You Like To Do?</h3>
+      <div class="action-buttons">
+        <a href="story-submission.html" class="start-reading-btn">✍️ Submit New Story</a>
+        <a href="author-profile.html" class="browse-stories-btn">👁️ View Profile</a>
+        <button onclick="downloadReport()" class="browse-stories-btn">📊 Export Earnings</button>
+      </div>
+    </div>
+
+    <!-- Notifications -->
+    <div class="notifications">
+      <h3>Notifications</h3>
+      <div class="notification-item success">
+        ✅ Your story "The Last Train Home" has been approved!
+      </div>
+      <div class="notification-item info">
+        💬 A reader left a 5-star review on "Letters to My Younger Self".
+      </div>
+      <div class="notification-item warning">
+        ⏳ "Neon City Escape" is still in review. Expected within 48 hours.
+      </div>
+    </div>
+  </section>
+
+  <!-- Earnings Chart (Simulated) -->
+  <section class="chart-section">
+    <h2>Earnings Overview (Last 6 Months)</h2>
+    <div class="chart-bar">
+      <div class="bar" style="height: 40px; width: 30%;" title="July: R550"></div>
+      <div class="bar" style="height: 40px; width: 50%;" title="August: R900"></div>
+      <div class="bar" style="height: 40px; width: 60%;" title="September: R1,100"></div>
+      <div class="bar" style="height: 40px; width: 70%;" title="October: R1,300"></div>
+      <div class="bar" style="height: 40px; width: 85%;" title="November: R1,820"></div>
+    </div>
+    <div class="chart-labels">
+      <span>Jul</span>
+      <span>Aug</span>
+      <span>Sep</span>
+      <span>Oct</span>
+      <span>Nov</span>
+    </div>
+  </section>
+
+  <!-- Footer -->
+   <footer>
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="StoryMatch_-_Primary_logo-removebg-preview.png" alt="StoryMatch Logo" class="footer-logo" />
+        <p>Sign in to our newsletter to get all the updates:</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+          <button type="submit">→</button>
+        </form>
+      </div>
+
+      <div class="footer-right">
+        <p>Connect with us through our social media links:</p>
+        <div class="social-icons">
+          <a href="https://web.facebook.com/storymatch.2025"><img src="facebookicon.png" alt="Facebook" /></a>
+          <a href="https://www.instagram.com/storymatch2025/"><img src="instagramicon.jpeg" alt="Instagram" /></a>
+          <a href="https://twitter.com"><img src="xtwittericon.jpeg" alt="Twitter" /></a>
+          <a href="https://www.pinterest.com"><img src="pinteresticon.jpeg" alt="Pinterest" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; 2025 StoryMatch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

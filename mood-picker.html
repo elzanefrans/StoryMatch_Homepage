@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What's Your Mood? – StoryMatch</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="elegant-header">
+    <a href="index.html"><img src="StoryMatch_-_Primary_logo-removebg-preview.png" alt="StoryMatch Logo" class="logo-image" /></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="mood-picker.html" class="active">Read Stories</a>
+      <a href="writer-signup.html">Write Stories</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero mood-hero">
+    <h1>How Are You Feeling Today?</h1>
+    <p>Pick a vibe, and we’ll match you with the perfect short story.</p>
+  </section>
+
+  <!-- Mood Grid -->
+  <section class="mood-grid">
+    <div class="mood-card" onclick="selectMood('hopeful')">
+      <h3>Hopeful</h3>
+      <p>Need a little light? Try a feel-good romance or uplifting journey.</p>
+    </div>
+
+    <div class="mood-card" onclick="selectMood('adventurous')">
+      <h3>Adventurous</h3>
+      <p>Craving excitement? Jump into fantasy, sci-fi, or mystery.</p>
+    </div>
+
+    <div class="mood-card" onclick="selectMood('melancholy')">
+      <h3>Melancholy</h3>
+      <p>In a reflective mood? Try poetic drama or emotional healing.</p>
+    </div>
+
+    <div class="mood-card" onclick="selectMood('curious')">
+      <h3>Curious</h3>
+      <p>Want to learn something new? Try quirky, witty, or philosophical tales.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+   <footer>
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="StoryMatch_-_Primary_logo-removebg-preview.png" alt="StoryMatch Logo" class="footer-logo" />
+        <p>Sign in to our newsletter to get all the updates:</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+          <button type="submit">→</button>
+        </form>
+      </div>
+
+      <div class="footer-right">
+        <p>Connect with us through our social media links:</p>
+        <div class="social-icons">
+          <a href="https://web.facebook.com/storymatch.2025"><img src="facebookicon.png" alt="Facebook" /></a>
+          <a href="https://www.instagram.com/storymatch2025/"><img src="instagramicon.jpeg" alt="Instagram" /></a>
+          <a href="https://twitter.com"><img src="xtwittericon.jpeg" alt="Twitter" /></a>
+          <a href="https://www.pinterest.com"><img src="pinteresticon.jpeg" alt="Pinterest" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; 2025 StoryMatch. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

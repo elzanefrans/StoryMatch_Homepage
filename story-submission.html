@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Submit a Story – StoryMatch</title>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="elegant-header">
+    <a href="index.html"><img src="StoryMatch_-_Primary_logo-removebg-preview.png" alt="StoryMatch Logo" class="logo-image" /></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="writer-dashboard.html">Dashboard</a>
+      <a href="author-profile.html">Profile</a>
+      <a href="story-submission.html" class="active">Submit</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero submit-hero">
+    <h1>Share Your Story</h1>
+    <p>Publish your short story in minutes. Earn 70% per sale.</p>
+  </section>
+
+  <!-- Submission Form -->
+  <section class="application-form-section">
+    <div class="form-container">
+      <h2>Submit Your Story</h2>
+      <form onsubmit="alert('Story submitted successfully!'); return false;">
+        <label>Title</label>
+        <input type="text" placeholder="The Last Train Home" required />
+
+        <label>Genre / Mood</label>
+        <select required>
+          <option>Hopeful Romance</option>
+          <option>Dark Mystery</option>
+          <option>Fantasy Escape</option>
+          <option>Feel-Good Comedy</option>
+          <option>Emotional Drama</option>
+        </select>
+
+        <label>Story (Max 2000 words)</label>
+        <textarea rows="6" placeholder="Start writing here..." required></textarea>
+
+        <label>Cover Image (Optional)</label>
+        <input type="file" accept="image/*" />
+
+        <button type="submit" class="browse-stories-btn">Publish Story</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+   <footer>
+    <div class="footer-top">
+      <div class="footer-left">
+        <img src="StoryMatch_-_Primary_logo-removebg-preview.png" alt="StoryMatch Logo" class="footer-logo" />
+        <p>Sign in to our newsletter to get all the updates:</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+          <button type="submit">→</button>
+        </form>
+      </div>
+
+      <div class="footer-right">
+        <p>Connect with us through our social media links:</p>
+        <div class="social-icons">
+          <a href="https://web.facebook.com/storymatch.2025"><img src="facebookicon.png" alt="Facebook" /></a>
+          <a href="https://www.instagram.com/storymatch2025/"><img src="instagramicon.jpeg" alt="Instagram" /></a>
+          <a href="https://twitter.com"><img src="xtwittericon.jpeg" alt="Twitter" /></a>
+          <a href="https://www.pinterest.com"><img src="pinteresticon.jpeg" alt="Pinterest" /></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; 2025 StoryMatch. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
